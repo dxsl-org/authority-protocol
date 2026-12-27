@@ -1,0 +1,14 @@
+[package]
+name = "authority-protocol"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0 OR MIT"
+authors = ["DXSL"]
+description = "Closed no_std AP <-> STM32 authority protocol: fixed frames, fourteen typed operations, fail-closed state machine"
+repository = "https://github.com/dxsl-org/authority-protocol"
+readme = "README.md"
+keywords = ["no-std", "embedded", "protocol", "stm32", "security"]
+categories = ["no-std::no-alloc", "embedded", "cryptography"]
+
+[dependencies]
+sha2 = { version = "0.10", default-features = false }
